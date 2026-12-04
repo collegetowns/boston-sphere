@@ -145,7 +145,7 @@ footer a { color: var(--navy); font-weight: 600; }
 <div class="wrap">
 
   <header class="mast">
-    <div class="left"><span id="dateline">Friday, November 27, 2026</span><small id="weather">Weather: Breezy Showers</small></div>
+    <div class="left"><span id="dateline">Friday, December 4, 2026</span><small id="weather">Weather: Mild Clouds</small></div>
     <div class="brand">
       <h1>
         <span>THE BOSTON</span>
@@ -590,416 +590,534 @@ footer a { color: var(--navy); font-weight: 600; }
 </svg>
 </template>
 
+<template id="cartoon-week-2026-12-04">
+<svg viewBox="0 0 800 500" role="img" aria-label="Cartoon: a giant smiling holiday tree covered in colorful lights stands on the Seaport waterfront, with a navy sign reading Spruced Up, while a seagull on a dock post exclaims Wow!" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#dce8f8"/>
+  <g fill="#fff" stroke="#0b2a5b" stroke-width="4">
+    <circle cx="330" cy="40" r="5"/><circle cx="480" cy="30" r="6"/><circle cx="300" cy="200" r="5"/><circle cx="520" cy="190" r="5"/><circle cx="60" cy="250" r="5"/>
+  </g>
+  <!-- harbor water -->
+  <rect x="0" y="430" width="800" height="70" fill="#1f5fbf" stroke="#0b2a5b" stroke-width="4"/>
+  <path d="M40 465 q20 -12 40 0 M180 470 q20 -12 40 0 M560 465 q20 -12 40 0 M700 472 q20 -12 40 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <!-- boardwalk -->
+  <rect x="-4" y="400" width="808" height="34" fill="#e8c34a" stroke="#0b2a5b" stroke-width="4"/>
+  <g stroke="#0b2a5b" stroke-width="3"><line x1="100" y1="400" x2="100" y2="434"/><line x1="220" y1="400" x2="220" y2="434"/><line x1="580" y1="400" x2="580" y2="434"/><line x1="700" y1="400" x2="700" y2="434"/></g>
+  <!-- tree -->
+  <rect x="380" y="360" width="40" height="44" fill="#c0283c" stroke="#0b2a5b" stroke-width="4"/>
+  <g fill="#2e8b57" stroke="#0b2a5b" stroke-width="4" stroke-linejoin="round">
+    <polygon points="400,150 290,370 510,370"/>
+    <polygon points="400,105 310,270 490,270"/>
+    <polygon points="400,70 335,190 465,190"/>
+  </g>
+  <polygon points="400,40 410,62 434,62 415,76 422,99 400,85 378,99 385,76 366,62 390,62" fill="#e8c34a" stroke="#0b2a5b" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#0b2a5b" stroke-width="3">
+    <circle cx="372" cy="170" r="8" fill="#c0283c"/><circle cx="420" cy="160" r="8" fill="#e8c34a"/><circle cx="440" cy="182" r="8" fill="#fff"/>
+    <circle cx="345" cy="250" r="8" fill="#e8c34a"/><circle cx="455" cy="245" r="8" fill="#c0283c"/><circle cx="400" cy="262" r="8" fill="#fff"/>
+    <circle cx="320" cy="350" r="8" fill="#c0283c"/><circle cx="365" cy="340" r="8" fill="#fff"/><circle cx="440" cy="345" r="8" fill="#e8c34a"/><circle cx="482" cy="355" r="8" fill="#fff"/>
+  </g>
+  <!-- tree face -->
+  <circle cx="385" cy="290" r="6" fill="#0b2a5b"/><circle cx="415" cy="290" r="6" fill="#0b2a5b"/>
+  <path d="M380 308 q20 18 40 0" fill="none" stroke="#0b2a5b" stroke-width="4" stroke-linecap="round"/>
+  <!-- sign: box 30..290 x 60..180, center (160,120) -->
+  <rect x="152" y="180" width="16" height="222" fill="#0b2a5b"/>
+  <rect x="30" y="60" width="260" height="120" rx="12" fill="#0b2a5b" stroke="#0b2a5b" stroke-width="4"/>
+  <text x="160" y="98" text-anchor="middle" dominant-baseline="middle" font-family="Graduate, serif" font-size="38" fill="#fff">SPRUCED</text>
+  <text x="160" y="142" text-anchor="middle" dominant-baseline="middle" font-family="Graduate, serif" font-size="38" fill="#fff">UP!</text>
+  <!-- dock post + seagull -->
+  <rect x="650" y="320" width="40" height="84" fill="#c0283c" stroke="#0b2a5b" stroke-width="4"/>
+  <g stroke="#0b2a5b" stroke-width="4" stroke-linejoin="round">
+    <ellipse cx="670" cy="292" rx="40" ry="26" fill="#fff"/>
+    <circle cx="645" cy="258" r="20" fill="#fff"/>
+    <polygon points="626,256 600,264 626,268" fill="#e8c34a"/>
+    <path d="M680 282 q22 -4 34 14 q-20 6 -34 -4 z" fill="#1f5fbf"/>
+  </g>
+  <circle cx="640" cy="252" r="4" fill="#0b2a5b"/>
+  <!-- speech bubble: box 560..760 x 140..220, center (660,180) -->
+  <polygon points="630,216 660,216 640,240" fill="#fff" stroke="#0b2a5b" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="560" y="140" width="200" height="80" rx="20" fill="#fff" stroke="#0b2a5b" stroke-width="4"/>
+  <rect x="632" y="214" width="26" height="8" fill="#fff"/>
+  <text x="660" y="180" text-anchor="middle" dominant-baseline="middle" font-family="Graduate, serif" font-size="40" fill="#0b2a5b">WOW!</text>
+</svg>
+</template>
+
 <!-- Editions, newest first. Each Friday night the update adds a new edition at the top.
      "Last week's top story" is always the lead of the edition right after it. -->
 <script type="application/json" id="editions">
 [
-  {
-    "id": "week-2026-11-27",
-    "date": "Friday, November 27, 2026",
-    "label": "Nov 27",
-    "weather": "Breezy Showers",
-    "preview": false,
-    "lead": {
-      "kicker": "Local",
-      "headline": "Museum's Holiday Trains Arrive On Time, Stunning Commuters",
-      "dek": "The 600-foot model railroad has no slow zones, which riders call the real science exhibit.",
-      "source": "Boston's Museum of Science Brings Back 600 Feet of Holiday Trains",
-      "url": "https://www.reddit.com/r/boston/search/?q=Museum%20of%20Science%20holiday%20trains&restrict_sr=1&sort=new",
-      "subreddit": "r/boston",
-      "art": "cartoon-week-2026-11-27"
-    },
-    "others": [
-      {
-        "kicker": "Thanksgiving",
-        "headline": "T Runs Sunday Schedule, Trains Still Stuffed",
-        "source": "MBTA Thanksgiving 2026: subway and bus run Sunday schedule",
-        "url": "https://www.reddit.com/r/mbta/search/?q=Thanksgiving%20schedule&restrict_sr=1&sort=new",
-        "subreddit": "r/mbta"
-      },
-      {
-        "kicker": "Black Friday",
-        "headline": "Bruins Spend Black Friday Raking Leafs",
-        "source": "Preview: Bruins host Leafs in Black Friday matinee",
-        "url": "https://www.reddit.com/r/bostonsports/search/?q=Bruins%20Leafs%20Black%20Friday&restrict_sr=1&sort=new",
-        "subreddit": "r/bostonsports"
-      },
-      {
-        "kicker": "Campus",
-        "headline": "Berklee Opera Proves Totally Aria-sistible",
-        "source": "Berklee wraps up fall season as La Bohème opens Nov. 19",
-        "url": "https://www.reddit.com/r/Berklee/search/?q=La%20Boheme%20opera&restrict_sr=1&sort=new",
-        "subreddit": "r/Berklee"
-      },
-      {
-        "kicker": "World",
-        "headline": "Mountaintop Chess Match Reaches Peak Performance",
-        "source": "Two men scale Ecuador mountain for record-breaking chess game",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=Ecuador%20mountain%20chess%20record&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Leftover Turkey Demands Its Own Space Saver",
-      "Pumpkin Pie Feels Crust-fallen By Sunday",
-      "Dunkin' Line Gives Thanks, Grows Longer",
-      "Nor'easter Leaves, Promises It Won't Be Long",
-      "Bluebike Too Tired, Takes Winter Off"
-    ],
-    "ads": [
-      {
-        "name": "Nap-tional Park Recliners",
-        "tagline": "The official seat of the post-turkey snooze.",
-        "body": "Our recliners lean back further than your Black Friday plans. Now with a built-in pie shelf.",
-        "cta": "Claim Your Nap"
-      },
-      {
-        "name": "Cran-tastic Commuter Mugs",
-        "tagline": "Keeps cider hot longer than your train takes to arrive.",
-        "body": "Spill-proof, cranberry-red and sized to outlast any commute. Well, almost any.",
-        "cta": "Grab A Mug"
-      }
-    ]
+ {
+  "id": "week-2026-12-04",
+  "date": "Friday, December 4, 2026",
+  "label": "Dec 4",
+  "weather": "Mild Clouds",
+  "preview": false,
+  "lead": {
+   "kicker": "Local",
+   "headline": "Seaport's Biggest Tree Yet Spruces Up Neighborhood",
+   "dek": "Ten thousand lights flip on tonight, finally making the Seaport wind feel festive.",
+   "source": "Seaport's 10th Light Up Seaport brings its biggest holiday tree yet",
+   "url": "https://www.reddit.com/r/boston/search/?q=Light%20Up%20Seaport%20tree&restrict_sr=1&sort=new",
+   "subreddit": "r/boston",
+   "art": "cartoon-week-2026-12-04"
   },
-  {
-    "id": "special-2026-11-23",
-    "date": "Monday, November 23, 2026",
-    "label": "GTA Special",
-    "weather": "Clear & Chilly",
-    "preview": false,
-    "lead": {
-      "kicker": "Special Edition",
-      "headline": "Boston Students Skip Class For Big Game Launch, Promise Professors They'll Be Back After A Brief 40-Hour Loading Screen",
-      "dek": "Local console repair shops report a rush of tired controllers being nursed back to health, and campus libraries say their quiet corners are now extra quiet. Students insist finals remain a top priority, right after the tutorial.",
-      "source": "Anticipation builds for Grand Theft Auto 6 release: \"All my friends are skipping classes\"",
-      "url": "https://www.reddit.com/r/boston/search/?q=GTA%206%20skipping%20classes&restrict_sr=1&sort=new",
-      "subreddit": "r/boston",
-      "art": "cartoon-special-2026-11-23"
-    },
-    "others": [
-      {
-        "kicker": "Local",
-        "headline": "Gamers Call In Sick For Launch Day, Boston Bosses Report Sudden Outbreak Of Wicked Bad Controller Thumb",
-        "source": "Gamers take sick days, plan schedules ahead of GTA 6 release",
-        "url": "https://www.reddit.com/r/boston/search/?q=GTA%20sick%20day&restrict_sr=1&sort=new",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "The T",
-        "headline": "PlayStation Network Wobbles On Launch Night, Green Line Riders Unimpressed By Any Delay Under 40 Minutes",
-        "source": "PSN Back Online After Two Outages Around GTA 6 Launch",
-        "url": "https://www.reddit.com/r/gaming/search/?q=PSN%20outage%20GTA&restrict_sr=1&sort=new",
-        "subreddit": "r/gaming"
-      },
-      {
-        "kicker": "Mass.",
-        "headline": "Game Finally Arrives After 13-Year Wait, Mass Pike Construction Crew Calls That Adorable",
-        "source": "Grand Theft Auto VI released after 13-year wait",
-        "url": "https://www.reddit.com/r/massachusetts/search/?q=GTA%20VI%20release&restrict_sr=1&sort=new",
-        "subreddit": "r/massachusetts"
-      },
-      {
-        "kicker": "World",
-        "headline": "English Schools Report 35,000 Extra Absences On Launch Day, Teachers Assign Essay On 'What I Played Instead Of Homework'",
-        "source": "Mad rush: GTA 6 launch saw 35,000 students skip schools in UK",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=GTA%206%20school%20absences&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Area Man Finally Finishes Waiting For Game, Immediately Waits For Download",
-      "Local Controller Says It Felt Pushed Around All Weekend",
-      "Game Breaks Sales Records, Area Wallet Breaks Its Silence",
-      "Couch Cushion Files For Overtime After Four-Day Shift",
-      "Pizza Driver Confirms Boston Traffic Still Harder Than Any Video Game",
-      "Student Pauses Finals, Learns Finals Do Not Have A Pause Button"
-    ],
-    "ads": [
-      {
-        "name": "Loading Screen Roast",
-        "tagline": "The only coffee that buffers your morning.",
-        "body": "Every cup drips exactly as slowly as your download, so you'll never wait alone. Now in Extra Bold and Please Stand By.",
-        "cta": "Brew While Waiting"
-      },
-      {
-        "name": "Couch Commandah",
-        "tagline": "Wicked comfy seating for marathon weekends.",
-        "body": "Features a snack tray, a finals-textbook footrest and a gentle chime reminding you Boston still exists outside. Cushions guaranteed never to rage-quit.",
-        "cta": "Take A Seat"
-      }
-    ]
+  "others": [
+   {
+    "kicker": "Sports",
+    "headline": "Celtics Hope To Fill Their NBA Cup",
+    "source": "Celtics embracing playoff-like test in NBA Cup quarterfinals",
+    "url": "https://www.reddit.com/r/bostonsports/search/?q=Celtics%20NBA%20Cup&restrict_sr=1&sort=new",
+    "subreddit": "r/bostonsports"
+   },
+   {
+    "kicker": "Campus",
+    "headline": "Tufts Donors Make Giving Tuesday Jumbo-Sized",
+    "source": "10,000 Strong: Tufts reaches historic Giving Tuesday milestone",
+    "url": "https://www.reddit.com/r/Tufts/search/?q=Giving%20Tuesday&restrict_sr=1&sort=new",
+    "subreddit": "r/Tufts"
+   },
+   {
+    "kicker": "Mass.",
+    "headline": "Salem Wraps 400th Birthday With Spell-ebration",
+    "source": "Salem 400+ finale celebration to be held Saturday, December 5",
+    "url": "https://www.reddit.com/r/massachusetts/search/?q=Salem%20400%20finale&restrict_sr=1&sort=new",
+    "subreddit": "r/massachusetts"
+   },
+   {
+    "kicker": "World",
+    "headline": "Prague Zoo's Baby Hippo Makes Big Splash",
+    "source": "Prague Zoo shows off its first baby hippo in 10 years",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=Prague%20Zoo%20baby%20hippo&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Frost Heaves Sigh, Return For Winter",
+   "Holiday Lights Feeling Wicked Bright",
+   "Snow Shovel Clears Its Schedule",
+   "Mittens Reunite After Year Apart",
+   "Harbor Ferries Stay Afloat Through New Year",
+   "Gingerbread Triple-Decker Crumbles Under Pressure"
+  ],
+  "ads": [
+   {
+    "name": "Fir Real Tree Farm",
+    "tagline": "Needles not included. Okay, a few are.",
+    "body": "Hand-picked evergreens that fit in any walk-up, as long as you carry them up three flights. We're rooting for you!",
+    "cta": "Pine Away Today"
+   },
+   {
+    "name": "Mitten Kittens Knitwear",
+    "tagline": "Warm hands, purr-fectly matched pairs.",
+    "body": "Our cozy mittens come with a tiny bell so you'll never lose one on the Common again. Snow way!",
+    "cta": "Paws For Warmth"
+   }
+  ]
+ },
+ {
+  "id": "week-2026-11-27",
+  "date": "Friday, November 27, 2026",
+  "label": "Nov 27",
+  "weather": "Breezy Showers",
+  "preview": false,
+  "lead": {
+   "kicker": "Local",
+   "headline": "Museum's Holiday Trains Arrive On Time, Stunning Commuters",
+   "dek": "The 600-foot model railroad has no slow zones, which riders call the real science exhibit.",
+   "source": "Boston's Museum of Science Brings Back 600 Feet of Holiday Trains",
+   "url": "https://www.reddit.com/r/boston/search/?q=Museum%20of%20Science%20holiday%20trains&restrict_sr=1&sort=new",
+   "subreddit": "r/boston",
+   "art": "cartoon-week-2026-11-27"
   },
-  {
-    "id": "week-2026-11-20",
-    "date": "Friday, November 20, 2026",
-    "label": "Nov 20",
-    "weather": "Sunny & Mild",
-    "preview": false,
-    "lead": {
-      "kicker": "Campus",
-      "headline": "Emerson Launches Content Creation Major, Reminds Students To Like, Subscribe And Also Attend Class",
-      "dek": "The new degree arrives in fall 2027, and admissions officers say the program has real potential to go viral. The dining hall has reportedly begun plating every meal for its best angle.",
-      "source": "Emerson College launches new content creation major for fall 2027",
-      "url": "https://www.reddit.com/r/EmersonCollege/search/?q=content%20creation%20major&restrict_sr=1&sort=new",
-      "subreddit": "r/EmersonCollege",
-      "art": "cartoon-week-2026-11-20"
-    },
-    "others": [
-      {
-        "kicker": "Thanksgiving",
-        "headline": "Market Basket Named Cheapest Spot For Thanksgiving Haul, Shoppers Say The Deal Is Totally Gravy",
-        "source": "Which grocery store has the best Thanksgiving deals in the Boston area?",
-        "url": "https://www.reddit.com/r/massachusetts/search/?q=Market%20Basket%20Thanksgiving%20prices&restrict_sr=1&sort=new",
-        "subreddit": "r/massachusetts"
-      },
-      {
-        "kicker": "Thanksgiving",
-        "headline": "Logan Braces For Thanksgiving Rush, Asks Travelers To Please Not Gobble Up All The Overhead Bins",
-        "source": "Logan travelers weathered the ground stop, now face the Thanksgiving rush",
-        "url": "https://www.reddit.com/r/boston/search/?q=Logan%20Thanksgiving%20travel&restrict_sr=1&sort=new",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "Cambridge",
-        "headline": "Dancers Perform Up The Side Of New Kendall Square Arts Space, Critics Call It A Wall-To-Wall Hit",
-        "source": "New performing arts space The Platform set to open this weekend",
-        "url": "https://www.reddit.com/r/CambridgeMA/search/?q=The%20Platform%20Kendall&restrict_sr=1&sort=new",
-        "subreddit": "r/CambridgeMA"
-      },
-      {
-        "kicker": "World",
-        "headline": "Estonian Trail Camera Spots 'Unicorn' Deer, Locals Agree It's One Point Ahead Of The Herd",
-        "source": "'Unicorn' caught on Saaremaa wildlife camera",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=unicorn%20deer%20Saaremaa&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Area Turkey Skips Thanksgiving Dinner, Says It Was Already Stuffed",
-      "Cranberry Growers Report Feeling Berry Good About The Season",
-      "Pumpkin Pie Sales Soar As Bakers Welcome New Crust-omers",
-      "Balmy Friday Lets Locals Wear Shorts One Last Time Before Hibernating",
-      "Gusty Winds Help Last Few Leaves Finally Make Their Big Exit",
-      "Commuter Gives Thanks For On-Time Train, Calls It A Holiday Miracle"
-    ],
-    "ads": [
-      {
-        "name": "Pie-thagorean Pumpkin Pies",
-        "tagline": "Every slice is a perfectly right angle of flavor.",
-        "body": "Our pies are baked with precision, because at Thanksgiving it's all about the crust-ulations. We've done the math: there's always room for seconds.",
-        "cta": "Calculate Your Slice"
-      },
-      {
-        "name": "Leftovah Lockahs",
-        "tagline": "Because the turkey deserves a wicked good second act.",
-        "body": "Our airtight containers keep holiday leftovers fresh for days, and every lid is guaranteed to match its bottom. A true Thanksgiving miracle.",
-        "cta": "Seal The Deal"
-      }
-    ]
+  "others": [
+   {
+    "kicker": "Thanksgiving",
+    "headline": "T Runs Sunday Schedule, Trains Still Stuffed",
+    "source": "MBTA Thanksgiving 2026: subway and bus run Sunday schedule",
+    "url": "https://www.reddit.com/r/mbta/search/?q=Thanksgiving%20schedule&restrict_sr=1&sort=new",
+    "subreddit": "r/mbta"
+   },
+   {
+    "kicker": "Black Friday",
+    "headline": "Bruins Spend Black Friday Raking Leafs",
+    "source": "Preview: Bruins host Leafs in Black Friday matinee",
+    "url": "https://www.reddit.com/r/bostonsports/search/?q=Bruins%20Leafs%20Black%20Friday&restrict_sr=1&sort=new",
+    "subreddit": "r/bostonsports"
+   },
+   {
+    "kicker": "Campus",
+    "headline": "Berklee Opera Proves Totally Aria-sistible",
+    "source": "Berklee wraps up fall season as La Bohème opens Nov. 19",
+    "url": "https://www.reddit.com/r/Berklee/search/?q=La%20Boheme%20opera&restrict_sr=1&sort=new",
+    "subreddit": "r/Berklee"
+   },
+   {
+    "kicker": "World",
+    "headline": "Mountaintop Chess Match Reaches Peak Performance",
+    "source": "Two men scale Ecuador mountain for record-breaking chess game",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=Ecuador%20mountain%20chess%20record&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Leftover Turkey Demands Its Own Space Saver",
+   "Pumpkin Pie Feels Crust-fallen By Sunday",
+   "Dunkin' Line Gives Thanks, Grows Longer",
+   "Nor'easter Leaves, Promises It Won't Be Long",
+   "Bluebike Too Tired, Takes Winter Off"
+  ],
+  "ads": [
+   {
+    "name": "Nap-tional Park Recliners",
+    "tagline": "The official seat of the post-turkey snooze.",
+    "body": "Our recliners lean back further than your Black Friday plans. Now with a built-in pie shelf.",
+    "cta": "Claim Your Nap"
+   },
+   {
+    "name": "Cran-tastic Commuter Mugs",
+    "tagline": "Keeps cider hot longer than your train takes to arrive.",
+    "body": "Spill-proof, cranberry-red and sized to outlast any commute. Well, almost any.",
+    "cta": "Grab A Mug"
+   }
+  ]
+ },
+ {
+  "id": "special-2026-11-23",
+  "date": "Monday, November 23, 2026",
+  "label": "GTA Special",
+  "weather": "Clear & Chilly",
+  "preview": false,
+  "lead": {
+   "kicker": "Special Edition",
+   "headline": "Boston Students Skip Class For Big Game Launch, Promise Professors They'll Be Back After A Brief 40-Hour Loading Screen",
+   "dek": "Local console repair shops report a rush of tired controllers being nursed back to health, and campus libraries say their quiet corners are now extra quiet. Students insist finals remain a top priority, right after the tutorial.",
+   "source": "Anticipation builds for Grand Theft Auto 6 release: \"All my friends are skipping classes\"",
+   "url": "https://www.reddit.com/r/boston/search/?q=GTA%206%20skipping%20classes&restrict_sr=1&sort=new",
+   "subreddit": "r/boston",
+   "art": "cartoon-special-2026-11-23"
   },
-  {
-    "id": "week-2026-11-13",
-    "date": "Friday, November 13, 2026",
-    "label": "Nov 13",
-    "weather": "Nor'easter",
-    "preview": false,
-    "lead": {
-      "kicker": "Campus",
-      "headline": "MIT Professors Bedazzle Campus Security Cameras, Announce Students Now Watched By Bling Brother",
-      "dek": "Faculty say the rhinestones are meant to start a conversation about surveillance. The cameras declined to comment, but sources say they have never looked so sharp.",
-      "source": "Surveillance expansion inspires debate and decoration",
-      "url": "https://www.reddit.com/r/mit/search/?q=bedazzle%20security%20cameras&restrict_sr=1&sort=new",
-      "subreddit": "r/mit",
-      "art": "cartoon-week-2026-11-13"
-    },
-    "others": [
-      {
-        "kicker": "The T",
-        "headline": "Green Line Closes Fairbanks Street Stop For Good, Finally Lets It Stop Stopping",
-        "source": "MBTA closing Green Line for 9 days, shuttering Fairbanks Street stop forever",
-        "url": "https://www.reddit.com/r/mbta/search/?q=Fairbanks%20Street%20Green%20Line&restrict_sr=1&sort=new",
-        "subreddit": "r/mbta"
-      },
-      {
-        "kicker": "Cambridge",
-        "headline": "City Council Reviews Harvard Square Kiosk, Says Former Newsstand Needs To Stand For Something",
-        "source": "Future of Harvard Square KiOSK in question after unanimous council vote",
-        "url": "https://www.reddit.com/r/CambridgeMA/search/?q=Harvard%20Square%20kiosk&restrict_sr=1&sort=new",
-        "subreddit": "r/CambridgeMA"
-      },
-      {
-        "kicker": "Local",
-        "headline": "Nor'easter Drenches Boston, Area Residents Say It's Just Mist Opportunity To Stay Inside",
-        "source": "First Alert: Tracking nor'easter as it moves across Boston and New England",
-        "url": "https://www.reddit.com/r/boston/search/?q=nor%27easter%20rain&restrict_sr=1&sort=new",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "World",
-        "headline": "Japan's 23-Year-Old Red Panda Sets Guinness Record, Still Standing Up For Himself",
-        "source": "Guinness to recognise Chiba zoo red panda as oldest in captivity at 23",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=red%20panda%20oldest%20Chiba&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Nor'easter Blows Through Town, Locals Call It A Breeze",
-      "Area Umbrella Turns Inside Out, Says It's Just Trying Something New",
-      "Iced Coffee Fans Unbothered By 40 Degrees, Say They Were Already Chill",
-      "Green Line Shuttle Buses Arrive Right On Schedule, Schedule Reads 'Eventually'",
-      "Turkey Prices Climb, Shoppers Refuse To Gobble It Up",
-      "Last Leaf Peepers Leave, Leaving Leaves"
-    ],
-    "ads": [
-      {
-        "name": "Wicked Wet Wellies",
-        "tagline": "Rain boots with a sole purpose: surviving the nor'easter.",
-        "body": "Our boots are so waterproof that puddles have filed a formal complaint. Step into savings before the next storm steps on you.",
-        "cta": "Boot Up Today"
-      },
-      {
-        "name": "Gravy Navy Boats",
-        "tagline": "The only boat in Boston that never gets stuck in harbor traffic.",
-        "body": "Each hand-glazed gravy boat sails smoothly across your table with room to spare. Thanksgiving is coming, so don't get caught gravy-less.",
-        "cta": "Set Sail For Gravy"
-      }
-    ]
+  "others": [
+   {
+    "kicker": "Local",
+    "headline": "Gamers Call In Sick For Launch Day, Boston Bosses Report Sudden Outbreak Of Wicked Bad Controller Thumb",
+    "source": "Gamers take sick days, plan schedules ahead of GTA 6 release",
+    "url": "https://www.reddit.com/r/boston/search/?q=GTA%20sick%20day&restrict_sr=1&sort=new",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "The T",
+    "headline": "PlayStation Network Wobbles On Launch Night, Green Line Riders Unimpressed By Any Delay Under 40 Minutes",
+    "source": "PSN Back Online After Two Outages Around GTA 6 Launch",
+    "url": "https://www.reddit.com/r/gaming/search/?q=PSN%20outage%20GTA&restrict_sr=1&sort=new",
+    "subreddit": "r/gaming"
+   },
+   {
+    "kicker": "Mass.",
+    "headline": "Game Finally Arrives After 13-Year Wait, Mass Pike Construction Crew Calls That Adorable",
+    "source": "Grand Theft Auto VI released after 13-year wait",
+    "url": "https://www.reddit.com/r/massachusetts/search/?q=GTA%20VI%20release&restrict_sr=1&sort=new",
+    "subreddit": "r/massachusetts"
+   },
+   {
+    "kicker": "World",
+    "headline": "English Schools Report 35,000 Extra Absences On Launch Day, Teachers Assign Essay On 'What I Played Instead Of Homework'",
+    "source": "Mad rush: GTA 6 launch saw 35,000 students skip schools in UK",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=GTA%206%20school%20absences&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Area Man Finally Finishes Waiting For Game, Immediately Waits For Download",
+   "Local Controller Says It Felt Pushed Around All Weekend",
+   "Game Breaks Sales Records, Area Wallet Breaks Its Silence",
+   "Couch Cushion Files For Overtime After Four-Day Shift",
+   "Pizza Driver Confirms Boston Traffic Still Harder Than Any Video Game",
+   "Student Pauses Finals, Learns Finals Do Not Have A Pause Button"
+  ],
+  "ads": [
+   {
+    "name": "Loading Screen Roast",
+    "tagline": "The only coffee that buffers your morning.",
+    "body": "Every cup drips exactly as slowly as your download, so you'll never wait alone. Now in Extra Bold and Please Stand By.",
+    "cta": "Brew While Waiting"
+   },
+   {
+    "name": "Couch Commandah",
+    "tagline": "Wicked comfy seating for marathon weekends.",
+    "body": "Features a snack tray, a finals-textbook footrest and a gentle chime reminding you Boston still exists outside. Cushions guaranteed never to rage-quit.",
+    "cta": "Take A Seat"
+   }
+  ]
+ },
+ {
+  "id": "week-2026-11-20",
+  "date": "Friday, November 20, 2026",
+  "label": "Nov 20",
+  "weather": "Sunny & Mild",
+  "preview": false,
+  "lead": {
+   "kicker": "Campus",
+   "headline": "Emerson Launches Content Creation Major, Reminds Students To Like, Subscribe And Also Attend Class",
+   "dek": "The new degree arrives in fall 2027, and admissions officers say the program has real potential to go viral. The dining hall has reportedly begun plating every meal for its best angle.",
+   "source": "Emerson College launches new content creation major for fall 2027",
+   "url": "https://www.reddit.com/r/EmersonCollege/search/?q=content%20creation%20major&restrict_sr=1&sort=new",
+   "subreddit": "r/EmersonCollege",
+   "art": "cartoon-week-2026-11-20"
   },
-  {
-    "id": "week-2026-11-06",
-    "date": "Friday, November 6, 2026",
-    "label": "Nov 6",
-    "weather": "Cold",
-    "preview": false,
-    "lead": {
-      "kicker": "Local",
-      "headline": "Wellesley Spends $900,000 Defending Parking Lot's Sacred Right To Stay Empty",
-      "dek": "Residents vowed to protect the lot's 47-year tradition of having nothing on it, citing its historic character and the very real risk of neighbors.",
-      "source": "Wellesley votes $900,000 to fight state plan to convert a community college parking lot to housing",
-      "url": "https://www.reddit.com/r/boston/search/?q=Wellesley%20parking%20lot%20housing&restrict_sr=1&sort=new",
-      "subreddit": "r/boston",
-      "art": "cartoon-lead"
-    },
-    "others": [
-      {
-        "kicker": "The T",
-        "headline": "Orange Line Hits 55 MPH Near North Station, Riders Brace For Unfamiliar Sensation Of Arriving",
-        "source": "MBTA increasing speeds on parts of Orange Line after track improvements",
-        "url": "https://www.reddit.com/r/mbta/search/?q=Orange%20Line%2055%20mph&restrict_sr=1&sort=new",
-        "subreddit": "r/mbta"
-      },
-      {
-        "kicker": "Campus",
-        "headline": "Renovated GSU Food Hall Unveils Two New Eateries, Same Line Stretching Back To 2019",
-        "source": "George Sherman Union Food Hall renovation adds new eateries this fall",
-        "url": "https://www.reddit.com/r/BostonU/search/?q=GSU%20food%20hall&restrict_sr=1&sort=new",
-        "subreddit": "r/BostonU"
-      },
-      {
-        "kicker": "Mass.",
-        "headline": "Salem Sweeps Up After Halloween, Mostly Using Leftover Broomsticks",
-        "source": "Salem Halloween 2026 guide: events, drone show, parking and trains",
-        "url": "https://www.reddit.com/r/massachusetts/search/?q=Salem%20Halloween&restrict_sr=1&sort=new",
-        "subreddit": "r/massachusetts"
-      },
-      {
-        "kicker": "World",
-        "headline": "British Otters Win Zoo Vote, Call New Heated Pool 'Otterly Deserved'",
-        "source": "Asian small-clawed otters win Vote Wild, earning £5,000 for a warm indoor pool",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=otters%20zoo%20vote&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Space Saver Season Opens Early, Lawn Chairs Report For Duty",
-      "Area Dad Insists Green Line Is Just Taking The Scenic Route",
-      "Lobster Roll Prices Leave Diners Feeling A Little Shellfish",
-      "Foliage Season Ends As Trees Turn Over A New Leaf",
-      "Kendall Square Startup Pivots Twice Before Lunch",
-      "Mass Pike Tolls Really Starting To Take Their Toll, Says Local Dad"
-    ],
-    "ads": [
-      {
-        "name": "Round & Round Wraps",
-        "tagline": "The only rotary you'll actually want to go around twice.",
-        "body": "Every wrap is rolled in a perfect circle, so you never know where it starts, where it ends, or who has the right of way. Now with extra yield.",
-        "cta": "Merge Into Savings"
-      },
-      {
-        "name": "Unbe-leaf-able Rakes",
-        "tagline": "Fall for us before your lawn falls for leaves.",
-        "body": "Our handcrafted rakes make yard work a breeze, especially on windy days. Don't let chores pile up. Leaf it to us!",
-        "cta": "Rake In The Deals"
-      }
-    ]
+  "others": [
+   {
+    "kicker": "Thanksgiving",
+    "headline": "Market Basket Named Cheapest Spot For Thanksgiving Haul, Shoppers Say The Deal Is Totally Gravy",
+    "source": "Which grocery store has the best Thanksgiving deals in the Boston area?",
+    "url": "https://www.reddit.com/r/massachusetts/search/?q=Market%20Basket%20Thanksgiving%20prices&restrict_sr=1&sort=new",
+    "subreddit": "r/massachusetts"
+   },
+   {
+    "kicker": "Thanksgiving",
+    "headline": "Logan Braces For Thanksgiving Rush, Asks Travelers To Please Not Gobble Up All The Overhead Bins",
+    "source": "Logan travelers weathered the ground stop, now face the Thanksgiving rush",
+    "url": "https://www.reddit.com/r/boston/search/?q=Logan%20Thanksgiving%20travel&restrict_sr=1&sort=new",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "Cambridge",
+    "headline": "Dancers Perform Up The Side Of New Kendall Square Arts Space, Critics Call It A Wall-To-Wall Hit",
+    "source": "New performing arts space The Platform set to open this weekend",
+    "url": "https://www.reddit.com/r/CambridgeMA/search/?q=The%20Platform%20Kendall&restrict_sr=1&sort=new",
+    "subreddit": "r/CambridgeMA"
+   },
+   {
+    "kicker": "World",
+    "headline": "Estonian Trail Camera Spots 'Unicorn' Deer, Locals Agree It's One Point Ahead Of The Herd",
+    "source": "'Unicorn' caught on Saaremaa wildlife camera",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=unicorn%20deer%20Saaremaa&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Area Turkey Skips Thanksgiving Dinner, Says It Was Already Stuffed",
+   "Cranberry Growers Report Feeling Berry Good About The Season",
+   "Pumpkin Pie Sales Soar As Bakers Welcome New Crust-omers",
+   "Balmy Friday Lets Locals Wear Shorts One Last Time Before Hibernating",
+   "Gusty Winds Help Last Few Leaves Finally Make Their Big Exit",
+   "Commuter Gives Thanks For On-Time Train, Calls It A Holiday Miracle"
+  ],
+  "ads": [
+   {
+    "name": "Pie-thagorean Pumpkin Pies",
+    "tagline": "Every slice is a perfectly right angle of flavor.",
+    "body": "Our pies are baked with precision, because at Thanksgiving it's all about the crust-ulations. We've done the math: there's always room for seconds.",
+    "cta": "Calculate Your Slice"
+   },
+   {
+    "name": "Leftovah Lockahs",
+    "tagline": "Because the turkey deserves a wicked good second act.",
+    "body": "Our airtight containers keep holiday leftovers fresh for days, and every lid is guaranteed to match its bottom. A true Thanksgiving miracle.",
+    "cta": "Seal The Deal"
+   }
+  ]
+ },
+ {
+  "id": "week-2026-11-13",
+  "date": "Friday, November 13, 2026",
+  "label": "Nov 13",
+  "weather": "Nor'easter",
+  "preview": false,
+  "lead": {
+   "kicker": "Campus",
+   "headline": "MIT Professors Bedazzle Campus Security Cameras, Announce Students Now Watched By Bling Brother",
+   "dek": "Faculty say the rhinestones are meant to start a conversation about surveillance. The cameras declined to comment, but sources say they have never looked so sharp.",
+   "source": "Surveillance expansion inspires debate and decoration",
+   "url": "https://www.reddit.com/r/mit/search/?q=bedazzle%20security%20cameras&restrict_sr=1&sort=new",
+   "subreddit": "r/mit",
+   "art": "cartoon-week-2026-11-13"
   },
-  {
-    "id": "week-2026-10-30",
-    "date": "Friday, October 30, 2026",
-    "label": "Oct 30",
-    "weather": "Nice",
-    "preview": false,
-    "lead": {
-      "kicker": "Local",
-      "headline": "Board Game Night Attendees Relieved Lasagna From Internet Stranger Contained Only Lasagna",
-      "dek": "Sources confirm the casserole, obtained through r/Boston, was delicious, layered, and free of any surprises beyond extra ricotta.",
-      "source": "Happy to confirm the Reddit Lasagna was a nonpoisoned hit at board game night!",
-      "url": "https://www.reddit.com/r/boston/search/?q=Reddit%20Lasagna%20nonpoisoned&restrict_sr=1",
-      "subreddit": "r/boston",
-      "art": "cartoon-lastweek"
-    },
-    "others": [
-      {
-        "kicker": "Skyline",
-        "headline": "Tourist Atop Prudential Asks Locals To Name One Building, Receives 400 Confident, Different Answers",
-        "source": "I'm at the top of the Prudential. What is the building with the vertical lights to the right of the Hancock Tower?",
-        "url": "https://www.reddit.com/r/boston/search/?q=top%20of%20the%20Prudential%20vertical%20lights&restrict_sr=1",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "Business",
-        "headline": "Brookline GameStop Closure Leaves Area 30-Year-Olds With Nowhere To Stand Around On Saturdays",
-        "source": "They're shutting down the GameStop in Brookline :(",
-        "url": "https://www.reddit.com/r/boston/search/?q=GameStop%20Brookline&restrict_sr=1",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "Culture",
-        "headline": "New Englander Clarifies He Wasn't Being Rude, He Was Just Helping You Efficiently And Without Eye Contact",
-        "source": "New England \"Rudeness\"",
-        "url": "https://www.reddit.com/r/boston/search/?q=New%20England%20Rudeness&restrict_sr=1",
-        "subreddit": "r/boston"
-      },
-      {
-        "kicker": "World",
-        "headline": "British Grower's 2,856-Pound Pumpkin Breaks World Record, Calls It A Gourd Day's Work",
-        "source": "British man's 2,856.8-pound pumpkin breaks world record",
-        "url": "https://www.reddit.com/r/worldnews/search/?q=pumpkin%20world%20record&restrict_sr=1&sort=new",
-        "subreddit": "r/worldnews"
-      }
-    ],
-    "newswire": [
-      "Fall Foliage Peaks For Exactly 40 Minutes",
-      "Salem Hits Capacity By 9 A.M.",
-      "Area Man Already Complaining About Snow That Hasn't Fallen",
-      "Sox Fan Begins Annual 'Next Year' Speech Early",
-      "Mass Pike Construction Cone Celebrates 20th Anniversary"
-    ],
-    "ads": [
-      {
-        "name": "Chowdah Champ Bibs",
-        "tagline": "For when your soup gets souper serious.",
-        "body": "Extra-wide coverage for clam-tastrophes of every size. Machine washable, oyster-cracker resistant, and certified totally un-shellfish.",
-        "cta": "Bib Your Best"
-      },
-      {
-        "name": "Snail Line Express",
-        "tagline": "Why wait for the train when you could wait for a snail?",
-        "body": "Our garden-fresh couriers deliver your letters in 5 to 7 business stops. Delays are not a bug, they're a slug.",
-        "cta": "Shell Out Less"
-      }
-    ]
-  }
+  "others": [
+   {
+    "kicker": "The T",
+    "headline": "Green Line Closes Fairbanks Street Stop For Good, Finally Lets It Stop Stopping",
+    "source": "MBTA closing Green Line for 9 days, shuttering Fairbanks Street stop forever",
+    "url": "https://www.reddit.com/r/mbta/search/?q=Fairbanks%20Street%20Green%20Line&restrict_sr=1&sort=new",
+    "subreddit": "r/mbta"
+   },
+   {
+    "kicker": "Cambridge",
+    "headline": "City Council Reviews Harvard Square Kiosk, Says Former Newsstand Needs To Stand For Something",
+    "source": "Future of Harvard Square KiOSK in question after unanimous council vote",
+    "url": "https://www.reddit.com/r/CambridgeMA/search/?q=Harvard%20Square%20kiosk&restrict_sr=1&sort=new",
+    "subreddit": "r/CambridgeMA"
+   },
+   {
+    "kicker": "Local",
+    "headline": "Nor'easter Drenches Boston, Area Residents Say It's Just Mist Opportunity To Stay Inside",
+    "source": "First Alert: Tracking nor'easter as it moves across Boston and New England",
+    "url": "https://www.reddit.com/r/boston/search/?q=nor%27easter%20rain&restrict_sr=1&sort=new",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "World",
+    "headline": "Japan's 23-Year-Old Red Panda Sets Guinness Record, Still Standing Up For Himself",
+    "source": "Guinness to recognise Chiba zoo red panda as oldest in captivity at 23",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=red%20panda%20oldest%20Chiba&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Nor'easter Blows Through Town, Locals Call It A Breeze",
+   "Area Umbrella Turns Inside Out, Says It's Just Trying Something New",
+   "Iced Coffee Fans Unbothered By 40 Degrees, Say They Were Already Chill",
+   "Green Line Shuttle Buses Arrive Right On Schedule, Schedule Reads 'Eventually'",
+   "Turkey Prices Climb, Shoppers Refuse To Gobble It Up",
+   "Last Leaf Peepers Leave, Leaving Leaves"
+  ],
+  "ads": [
+   {
+    "name": "Wicked Wet Wellies",
+    "tagline": "Rain boots with a sole purpose: surviving the nor'easter.",
+    "body": "Our boots are so waterproof that puddles have filed a formal complaint. Step into savings before the next storm steps on you.",
+    "cta": "Boot Up Today"
+   },
+   {
+    "name": "Gravy Navy Boats",
+    "tagline": "The only boat in Boston that never gets stuck in harbor traffic.",
+    "body": "Each hand-glazed gravy boat sails smoothly across your table with room to spare. Thanksgiving is coming, so don't get caught gravy-less.",
+    "cta": "Set Sail For Gravy"
+   }
+  ]
+ },
+ {
+  "id": "week-2026-11-06",
+  "date": "Friday, November 6, 2026",
+  "label": "Nov 6",
+  "weather": "Cold",
+  "preview": false,
+  "lead": {
+   "kicker": "Local",
+   "headline": "Wellesley Spends $900,000 Defending Parking Lot's Sacred Right To Stay Empty",
+   "dek": "Residents vowed to protect the lot's 47-year tradition of having nothing on it, citing its historic character and the very real risk of neighbors.",
+   "source": "Wellesley votes $900,000 to fight state plan to convert a community college parking lot to housing",
+   "url": "https://www.reddit.com/r/boston/search/?q=Wellesley%20parking%20lot%20housing&restrict_sr=1&sort=new",
+   "subreddit": "r/boston",
+   "art": "cartoon-lead"
+  },
+  "others": [
+   {
+    "kicker": "The T",
+    "headline": "Orange Line Hits 55 MPH Near North Station, Riders Brace For Unfamiliar Sensation Of Arriving",
+    "source": "MBTA increasing speeds on parts of Orange Line after track improvements",
+    "url": "https://www.reddit.com/r/mbta/search/?q=Orange%20Line%2055%20mph&restrict_sr=1&sort=new",
+    "subreddit": "r/mbta"
+   },
+   {
+    "kicker": "Campus",
+    "headline": "Renovated GSU Food Hall Unveils Two New Eateries, Same Line Stretching Back To 2019",
+    "source": "George Sherman Union Food Hall renovation adds new eateries this fall",
+    "url": "https://www.reddit.com/r/BostonU/search/?q=GSU%20food%20hall&restrict_sr=1&sort=new",
+    "subreddit": "r/BostonU"
+   },
+   {
+    "kicker": "Mass.",
+    "headline": "Salem Sweeps Up After Halloween, Mostly Using Leftover Broomsticks",
+    "source": "Salem Halloween 2026 guide: events, drone show, parking and trains",
+    "url": "https://www.reddit.com/r/massachusetts/search/?q=Salem%20Halloween&restrict_sr=1&sort=new",
+    "subreddit": "r/massachusetts"
+   },
+   {
+    "kicker": "World",
+    "headline": "British Otters Win Zoo Vote, Call New Heated Pool 'Otterly Deserved'",
+    "source": "Asian small-clawed otters win Vote Wild, earning £5,000 for a warm indoor pool",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=otters%20zoo%20vote&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Space Saver Season Opens Early, Lawn Chairs Report For Duty",
+   "Area Dad Insists Green Line Is Just Taking The Scenic Route",
+   "Lobster Roll Prices Leave Diners Feeling A Little Shellfish",
+   "Foliage Season Ends As Trees Turn Over A New Leaf",
+   "Kendall Square Startup Pivots Twice Before Lunch",
+   "Mass Pike Tolls Really Starting To Take Their Toll, Says Local Dad"
+  ],
+  "ads": [
+   {
+    "name": "Round & Round Wraps",
+    "tagline": "The only rotary you'll actually want to go around twice.",
+    "body": "Every wrap is rolled in a perfect circle, so you never know where it starts, where it ends, or who has the right of way. Now with extra yield.",
+    "cta": "Merge Into Savings"
+   },
+   {
+    "name": "Unbe-leaf-able Rakes",
+    "tagline": "Fall for us before your lawn falls for leaves.",
+    "body": "Our handcrafted rakes make yard work a breeze, especially on windy days. Don't let chores pile up. Leaf it to us!",
+    "cta": "Rake In The Deals"
+   }
+  ]
+ },
+ {
+  "id": "week-2026-10-30",
+  "date": "Friday, October 30, 2026",
+  "label": "Oct 30",
+  "weather": "Nice",
+  "preview": false,
+  "lead": {
+   "kicker": "Local",
+   "headline": "Board Game Night Attendees Relieved Lasagna From Internet Stranger Contained Only Lasagna",
+   "dek": "Sources confirm the casserole, obtained through r/Boston, was delicious, layered, and free of any surprises beyond extra ricotta.",
+   "source": "Happy to confirm the Reddit Lasagna was a nonpoisoned hit at board game night!",
+   "url": "https://www.reddit.com/r/boston/search/?q=Reddit%20Lasagna%20nonpoisoned&restrict_sr=1",
+   "subreddit": "r/boston",
+   "art": "cartoon-lastweek"
+  },
+  "others": [
+   {
+    "kicker": "Skyline",
+    "headline": "Tourist Atop Prudential Asks Locals To Name One Building, Receives 400 Confident, Different Answers",
+    "source": "I'm at the top of the Prudential. What is the building with the vertical lights to the right of the Hancock Tower?",
+    "url": "https://www.reddit.com/r/boston/search/?q=top%20of%20the%20Prudential%20vertical%20lights&restrict_sr=1",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "Business",
+    "headline": "Brookline GameStop Closure Leaves Area 30-Year-Olds With Nowhere To Stand Around On Saturdays",
+    "source": "They're shutting down the GameStop in Brookline :(",
+    "url": "https://www.reddit.com/r/boston/search/?q=GameStop%20Brookline&restrict_sr=1",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "Culture",
+    "headline": "New Englander Clarifies He Wasn't Being Rude, He Was Just Helping You Efficiently And Without Eye Contact",
+    "source": "New England \"Rudeness\"",
+    "url": "https://www.reddit.com/r/boston/search/?q=New%20England%20Rudeness&restrict_sr=1",
+    "subreddit": "r/boston"
+   },
+   {
+    "kicker": "World",
+    "headline": "British Grower's 2,856-Pound Pumpkin Breaks World Record, Calls It A Gourd Day's Work",
+    "source": "British man's 2,856.8-pound pumpkin breaks world record",
+    "url": "https://www.reddit.com/r/worldnews/search/?q=pumpkin%20world%20record&restrict_sr=1&sort=new",
+    "subreddit": "r/worldnews"
+   }
+  ],
+  "newswire": [
+   "Fall Foliage Peaks For Exactly 40 Minutes",
+   "Salem Hits Capacity By 9 A.M.",
+   "Area Man Already Complaining About Snow That Hasn't Fallen",
+   "Sox Fan Begins Annual 'Next Year' Speech Early",
+   "Mass Pike Construction Cone Celebrates 20th Anniversary"
+  ],
+  "ads": [
+   {
+    "name": "Chowdah Champ Bibs",
+    "tagline": "For when your soup gets souper serious.",
+    "body": "Extra-wide coverage for clam-tastrophes of every size. Machine washable, oyster-cracker resistant, and certified totally un-shellfish.",
+    "cta": "Bib Your Best"
+   },
+   {
+    "name": "Snail Line Express",
+    "tagline": "Why wait for the train when you could wait for a snail?",
+    "body": "Our garden-fresh couriers deliver your letters in 5 to 7 business stops. Delays are not a bug, they're a slug.",
+    "cta": "Shell Out Less"
+   }
+  ]
+ }
 ]
 </script>
 
